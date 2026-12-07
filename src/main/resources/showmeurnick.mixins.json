@@ -2,9 +2,7 @@
   "required": true,
   "minVersion": "0.8",
   "package": "ru.feytox.showmeurnick.mixin",
-  "compatibilityLevel": "JAVA_17",
-  "mixins": [
-  ],
+  "compatibilityLevel": "JAVA_25",
   "client": [
     "KeyboardMixin",
     "MouseMixin"

@@ -3,15 +3,15 @@
   "id": "showyourself",
   "version": "${version}",
   "name": "ShowYourself",
-  "description": "See players' hidden nicknames.",
+  "description": "Unofficial Minecraft 26.3 port of Show Yourself. See players' hidden nicknames.",
   "authors": [
     "Feytox",
     "DearFox"
   ],
   "contact": {
-    "homepage": "https://modrinth.com/mod/show-yourself",
-    "sources": "https://github.com/feytox/ShowYourself",
-    "issues": "https://github.com/feytox/ShowYourself/issues"
+    "homepage": "https://github.com/MaximPixel/show-yourself-26.3",
+    "sources": "https://github.com/MaximPixel/show-yourself-26.3",
+    "issues": "https://github.com/MaximPixel/show-yourself-26.3/issues"
   },
   "license": "MIT",
   "icon": "assets/showmeurnick/icon.png",
@@ -28,7 +28,9 @@
     "showmeurnick.mixins.json"
   ],
   "depends": {
-    "fabric": "*",
-    "minecraft": "1.21.x"
+    "fabricloader": ">=0.19.5",
+    "fabric-api": ">=${fabric_version}",
+    "minecraft": "=${minecraft_version}",
+    "java": ">=25"
   }
 }

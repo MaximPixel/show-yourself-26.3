@@ -1,3 +1,17 @@
+## Порт на Minecraft 26.3
+
+Неофициальная сборка Show Yourself 1.1.2 для клиента Minecraft Java Edition 26.3.
+
+Порт основан на [Show Yourself](https://github.com/feytox/ShowYourself) от Feytox и DearFox. Код распространяется по [лицензии MIT](LICENSE).
+
+1. Установите Java 25, Fabric Loader 0.19.5 или новее и [Fabric API 0.169.0+26.3](https://modrinth.com/mod/fabric-api/versions?g=26.3).
+2. Поместите `showyourself-1.1.2+mc26.3.jar` в папку `mods` клиента. MidnightLib уже встроена в JAR.
+3. Наведитесь на игрока и нажмите кнопку «Использовать» (по умолчанию ПКМ). Ник появится над панелью быстрого доступа.
+
+Настройки хранятся в `config/showyourself.json`. По умолчанию мод срабатывает на дистанции от 3 до 32 блоков. Максимальную дистанцию можно увеличить до 64 блоков. С [Mod Menu](https://modrinth.com/mod/modmenu) настройки также доступны в игре.
+
+Для сборки запустите `./gradlew build` (на Windows `gradlew.bat build`) с JDK 25. Готовый JAR появится в `build/libs`.
+
 ## EN
 
 With the Show Yourself mod, you can find out the player's nickname simply by right-clicking on it. Suitable for servers on which nicknames are hidden above the players. Usually on such servers there is already a plugin for this that allows you to do this, but it works at a very small distance, and you don’t always want to approach a strange player to find out his nickname. In the config, you can specify at what distance this mod will work (up to 64 blocks).
