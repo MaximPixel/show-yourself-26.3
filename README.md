@@ -1,11 +1,11 @@
 ## Порт на Minecraft 26.3
 
-Неофициальная сборка Show Yourself 1.1.2 для клиента Minecraft Java Edition 26.3.
+Неофициальный порт Show Yourself для клиента Minecraft Java Edition 26.3.
 
 Порт основан на [Show Yourself](https://github.com/feytox/ShowYourself) от Feytox и DearFox. Код распространяется по [лицензии MIT](LICENSE).
 
-1. Установите Java 25, Fabric Loader 0.19.5 или новее и [Fabric API 0.169.0+26.3](https://modrinth.com/mod/fabric-api/versions?g=26.3).
-2. Поместите `showyourself-1.1.2+mc26.3.jar` в папку `mods` клиента. MidnightLib уже встроена в JAR.
+1. Установите Java 25 или новее, Fabric Loader 0.19.3 или новее и [Fabric API 0.160.5+26.3 или более свежую сборку для 26.3](https://modrinth.com/mod/fabric-api/versions?g=26.3).
+2. Поместите `showyourself-1.1.3+mc26.3.jar` в папку `mods` клиента. При обновлении удалите предыдущий JAR Show Yourself. MidnightLib уже встроена.
 3. Наведитесь на игрока и нажмите кнопку «Использовать» (по умолчанию ПКМ). Ник появится над панелью быстрого доступа.
 
 Настройки хранятся в `config/showyourself.json`. По умолчанию мод срабатывает на дистанции от 3 до 32 блоков. Максимальную дистанцию можно увеличить до 64 блоков. С [Mod Menu](https://modrinth.com/mod/modmenu) настройки также доступны в игре.
